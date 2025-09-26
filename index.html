@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>GenieeFeed</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: system-ui, sans-serif; background:#0b0c10; color:#e8e8e8; margin:0; line-height:1.6 }
+    header, main, footer { max-width:900px; margin:auto; padding:20px }
+    h1,h2 { color:#7dd3fc }
+    a { color:#7dd3fc; text-decoration:none }
+    a:hover { text-decoration:underline }
+    nav { text-align:center; background:#111217; padding:12px; position:sticky; top:0 }
+    nav a { margin:0 10px; font-weight:500 }
+    .card { background:#111217; padding:24px; border-radius:12px; margin-top:20px }
+    footer { color:#aaa; font-size:.9rem; text-align:center; margin-top:40px }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#privacy">Privacy Policy</a>
+  </nav>
+
+  <header id="home">
+    <h1>Welcome to GenieeFeed 🚀</h1>
+    <p>This is the temporary landing page. Scroll down or click to read our Privacy Policy.</p>
+    <p><a href="#privacy">Read Privacy Policy ↓</a></p>
+  </header>
+
+  <main id="privacy">
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <p><strong>GenieeFeed</strong> (“we”, “us”, “our”) respects your privacy. This temporary Privacy Policy explains how we collect, use, and protect your data.</p>
+
+      <h2>Information We Collect</h2>
+      <ul>
+        <li>Account data you provide (email, display name, etc.)</li>
+        <li>OAuth tokens from connected platforms (e.g., X/Twitter)</li>
+        <li>Basic usage data, device info, crash logs</li>
+      </ul>
+
+      <h2>How We Use Data</h2>
+      <ul>
+        <li>Provide and improve our Service</li>
+        <li>Authenticate and keep sessions secure</li>
+        <li>Enable posting/scheduling features you request</li>
+      </ul>
+
+      <h2>Your Rights</h2>
+      <p>You may request access, correction, or deletion of your personal data at any time.</p>
+
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:support@genieefeed.app">support@genieefeed.app</a></p>
+      <p>Address: <em>Your company address here</em></p>
+
+      <hr />
+      <p style="color:#aaa">This is a temporary policy for development/testing purposes. Replace with a full policy before launch.</p>
+    </div>
+  </main>
+
+  <footer>
+    © <span id="y"></span> GenieeFeed. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
